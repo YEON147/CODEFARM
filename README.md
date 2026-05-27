@@ -41,6 +41,7 @@
       <ul>
         <li>프론트엔드 전반(Vue.js, Vite, Pinia) 구현</li>
         <li>서비스 비주얼 및 인터페이스 디자인</li>
+        <li>로그인/회원가입, 메인, 커리큘럼, 카드, 마이페이지 UI/UX 구현</li>
       </ul>
     </td>
     <td align="center">
